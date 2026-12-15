@@ -1,19 +1,19 @@
 {
   "channel": "dev",
-  "build": 848,
+  "build": 850,
   "version": "0.1.0",
   "x86_64-linux": {
     "urls": [
-      "https://github.com/GustavoGarone/griasdi-nix/releases/download/dev-848/griasdi-0.1.0-x86_64-linux.tar.gz",
-      "https://griasdi.doodleshnookie.net/updates/dev/848/griasdi-0.1.0-x86_64-linux.tar.gz"
+      "https://github.com/GustavoGarone/griasdi-nix/releases/download/dev-850/griasdi-0.1.0-x86_64-linux.tar.gz",
+      "https://griasdi.doodleshnookie.net/updates/dev/850/griasdi-0.1.0-x86_64-linux.tar.gz"
     ],
-    "sha256": "903bfcb5f062f117586c73c02c6f1b7283b9864e758af2b9adfff7b390f3b06a"
+    "sha256": "9639dac5b6ac29f2685bc8dc180e5e711c6c3c6ece7e4801c0d18b915b77036b"
   },
   "aarch64-linux": {
     "urls": [
-      "https://github.com/GustavoGarone/griasdi-nix/releases/download/dev-848/griasdi-0.1.0-aarch64-linux.tar.gz",
-      "https://griasdi.doodleshnookie.net/updates/dev/848/griasdi-0.1.0-aarch64-linux.tar.gz"
+      "https://github.com/GustavoGarone/griasdi-nix/releases/download/dev-850/griasdi-0.1.0-aarch64-linux.tar.gz",
+      "https://griasdi.doodleshnookie.net/updates/dev/850/griasdi-0.1.0-aarch64-linux.tar.gz"
     ],
-    "sha256": "458f41497be53809a318aa469eebb2b04a032d6af1585189b24e1b881b672ffb"
+    "sha256": "be843c48a48ab13c482dd05b016dd13ec72c60043101377f343395210d00be8f"
   }
 }
